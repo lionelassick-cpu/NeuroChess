@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+model.npy
+*.pgn
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.pgn
