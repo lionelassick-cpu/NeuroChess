@@ -19,3 +19,4 @@ The trainer samples positions and fits ridge regression to game outcomes (-1, 0,
 
 ## Tests
 `python -m unittest discover -s tests`
+# NeuroChess
